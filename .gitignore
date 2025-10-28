@@ -1,0 +1,12 @@
+# compiled binaries
+student_mgmt
+student_mgmt.exe
+
+# data file
+students.dat
+
+# editor files
+.vscode/
+*.swp
+*.tmp
+*.o
